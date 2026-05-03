@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Bakes — Artisan Pink Bakery & Celebration Cakes</title>
+  <meta name="description" content="Prime Bakes crafts artisan cakes, fresh bread, macarons and pastries with locally sourced ingredients. Celebrating happiness, one pink bite at a time." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">P</span>
+        <span class="logo-text">
+          <span class="logo-name">Prime Bakes</span>
+          <span class="logo-tag">Celebrating happiness</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#franchise">Franchise</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-hero btn-sm">🛍 Order Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <span class="badge">✨ Freshly baked since 1998 · 20+ stores</span>
+        <h1 class="hero-title">
+          Satisfy your
+          <span class="script-word">sweet</span>
+          tooth with our pink baked goods
+        </h1>
+        <p class="hero-sub">
+          From velvet sponge cakes to flaky croissants — every Prime Bakes
+          creation is hand-crafted with locally sourced ingredients and a
+          generous swirl of love.
+        </p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-hero btn-xl">Shop Now <span class="arrow">→</span></a>
+          <a href="#menu" class="btn btn-soft btn-xl">Explore Menu</a>
+        </div>
+        <div class="hero-meta">
+          <div class="avatars">
+            <span>A</span><span>M</span><span>K</span><span>S</span>
+          </div>
+          <div>
+            <div class="stars">★★★★★</div>
+            <p class="meta-sub">Loved by 10,000+ happy customers</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" data-delay="150">
+        <span class="ring"></span>
+        <span class="glow"></span>
+        <div class="cake-frame">
+          <img src="assets/hero-cake.jpg" alt="Pink layer cake with raspberries and edible flowers" />
+        </div>
+        <div class="float-card float-card-1">
+          <p class="muted">Today's Special</p>
+          <p class="title">Rose Velvet</p>
+        </div>
+        <div class="float-card float-card-2">
+          <span class="card-icon">✨</span>
+          <div>
+            <p class="muted">Free Delivery</p>
+            <p class="title-sm">Above ₹499</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>✦ Cakes</span><span>✦ Bread</span><span>✦ Cookies</span>
+        <span>✦ Macarons</span><span>✦ Muffins</span><span>✦ Savories</span>
+        <span>✦ Custom Orders</span><span>✦ Wedding Cakes</span>
+        <span>✦ Cakes</span><span>✦ Bread</span><span>✦ Cookies</span>
+        <span>✦ Macarons</span><span>✦ Muffins</span><span>✦ Savories</span>
+        <span>✦ Custom Orders</span><span>✦ Wedding Cakes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Menu</p>
+        <h2>A scrumptious <em>collection</em> of baked goods</h2>
+        <p class="lead">Six categories. Hundreds of recipes. One promise — every bite tells a story.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story" id="story">
+    <div class="container story-grid">
+      <div class="story-img reveal">
+        <div class="story-img-wrap">
+          <img src="assets/craft.jpg" alt="Artisan baker piping pink frosting" />
+        </div>
+        <div class="story-badge float-card-2">
+          <p class="big-num">25+</p>
+          <p class="muted">Years of love</p>
+        </div>
+      </div>
+      <div class="story-copy">
+        <div class="reveal">
+          <p class="eyebrow">Who we are</p>
+          <h2>Where passion meets <em>perfection</em></h2>
+          <p class="lead">
+            Founded on quality and freshness, Prime Bakes uses locally sourced
+            ingredients to create delightful treats. Our skilled artisans
+            infuse passion into every loaf, pastry, cake and cookie.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card reveal" data-delay="0"><span>🌾</span><p>Locally Sourced</p></div>
+          <div class="feature-card reveal" data-delay="100"><span>💖</span><p>Made With Love</p></div>
+          <div class="feature-card reveal" data-delay="200"><span>🏆</span><p>Award Winning</p></div>
+        </div>
+        <div class="stats reveal">
+          <div><p class="big">25+</p><p class="muted">Years of baking</p></div>
+          <div><p class="big">20+</p><p class="muted">Stores in Guwahati</p></div>
+          <div><p class="big">150+</p><p class="muted">Signature recipes</p></div>
+          <div><p class="big">10k+</p><p class="muted">Happy customers</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Sweet words</p>
+        <h2>Loved by <em>thousands</em></h2>
+      </div>
+      <div class="reviews" id="reviews"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Better yet, see us <em>in person</em></h2>
+        <p class="lead">We love our customers — pop in any time during normal hours.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal"><span>📍</span><h3>20+ Stores</h3><p>Across Guwahati, serving you anytime, anywhere.</p></div>
+        <div class="contact-card reveal" data-delay="100"><span>🕘</span><h3>Open Today</h3><p>09:00 AM – 09:00 PM, Monday to Sunday.</p></div>
+        <div class="contact-card reveal" data-delay="200"><span>📞</span><h3>WhatsApp</h3><p>+91 70029 96600 — order or customize.</p></div>
+      </div>
+      <div class="cta-banner reveal">
+        <h3>Ready to celebrate happiness?</h3>
+        <p>Order online, customize a cake, or simply walk in for the freshest bakes in town.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/917002996600" class="btn btn-white btn-xl">Order on WhatsApp</a>
+          <a href="#" class="btn btn-ghost btn-xl">Find a store</a>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <span class="logo-mark">P</span>
+          <span class="logo-name" style="color:#fff">Prime Bakes</span>
+        </div>
+        <p class="footer-about">Celebrating happiness, one bake at a time. Crafted in Guwahati with love.</p>
+      </div>
+      <div><h4>Menu</h4><ul><li>Cake</li><li>Bread</li><li>Cookies</li><li>Muffins</li><li>Savories</li></ul></div>
+      <div><h4>Company</h4><ul><li>About Us</li><li>Franchise</li><li>Locator</li><li>Careers</li></ul></div>
+      <div><h4>Contact</h4><ul><li>WhatsApp</li><li>Instagram</li><li>Facebook</li><li>Email</li></ul></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Prime Bakes — All Rights Reserved.</p>
+      <p class="italic">Celebrating happiness 🍰</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
